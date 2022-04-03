@@ -2,4 +2,3 @@
 GROUP G7
 
 
-Resolving the Case Study - Solution (1).docx
